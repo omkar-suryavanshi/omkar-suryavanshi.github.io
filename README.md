@@ -47,4 +47,4 @@ Then open http://localhost:8000.
 - **New résumé:** replace `Omkar_Suryavanshi_Resume.pdf` with the new file (keep the same name), then `git add .`, `git commit -m "Update resume"`, `git push`.
 - **Text changes:** edit `index.html`. Each section is marked with a comment like `<!-- PROJECTS -->`.
 - **Colours:** change the variables at the top of `assets/style.css` (`--accent` is the green).
-- **After it's live:** fill in the `og:url` placeholder near the top of `index.html` with your real address, so link previews in email and chat apps look right.
+- **Live address:** https://omkar-suryavanshi.github.io/ (set in the `og:url` and `canonical` tags near the top of `index.html`).
